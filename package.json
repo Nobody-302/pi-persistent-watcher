@@ -1,0 +1,56 @@
+{
+  "name": "pi-persistent-watcher",
+  "version": "0.1.0",
+  "description": "Background commands, timers and file watches that survive a Pi restart and wake the agent when they finish",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nobody-302",
+  "homepage": "https://github.com/Nobody-302/pi-persistent-watcher#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nobody-302/pi-persistent-watcher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nobody-302/pi-persistent-watcher/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "background",
+    "jobs",
+    "watcher"
+  ],
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "@earendil-works/pi-ai": "^1.12.0",
+    "@earendil-works/pi-tui": "^1.12.0",
+    "typebox": "*",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
