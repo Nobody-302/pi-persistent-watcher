@@ -40,6 +40,10 @@ Needs Pi 1.8 or newer. Tested with Pi 1.12 on Windows.
 - A restart of the computer ends the commands. They are then reported as `lost`.
 - Set `PERSIST_WATCHER_DEBUG=1` to write an event trail to `watchers/debug.log`.
 
+## Thanks
+
+Thanks to [pi-background](https://github.com/pringled/pi-extensions/tree/main/packages/pi-background) by Thomas van Dongen. Its approach to background jobs was the starting point for this extension. If your jobs do not have to survive a restart, use that one.
+
 ## Development
 
 `npm install`, then `npm test` and `npm run typecheck`.
