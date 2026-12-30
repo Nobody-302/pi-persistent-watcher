@@ -1,5 +1,7 @@
 # pi-persistent-watcher
 
+> **Early version.** It works in my tests, but so far only on Windows and with Pi 1.12. If something breaks or is confusing, please [report it](https://github.com/Nobody-302/pi-persistent-watcher/issues/new/choose). Ideas are welcome too.
+
 Background work that **survives closing or restarting Pi** and wakes the agent when it finishes, even if Pi was closed in the meantime.
 
 ## Install
