@@ -8,7 +8,7 @@ Background work that **survives closing or restarting Pi** and wakes the agent w
 pi install git:github.com/Nobody-302/pi-persistent-watcher
 ```
 
-Needs Pi 1.8 or newer. Tested with Pi 1.12 on Windows.
+Tested with Pi 1.12 on Windows.
 
 ## When to use it
 
